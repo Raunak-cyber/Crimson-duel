@@ -1,0 +1,8 @@
+{
+  "name": "Crimson Duel",
+  "description": "Multi-player stickman combat arena with custom weapon forging, local co-op and versus modes, and real-time online multiplayer on a crimson and obsidian aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
